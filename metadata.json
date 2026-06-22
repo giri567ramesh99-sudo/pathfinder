@@ -1,0 +1,8 @@
+{
+  "name": "Pathfinders",
+  "description": "A skills-based labor platform designed for the Anytime for Nepal newly framework, mapping competencies, identifying gaps, and matching talents to opportunities in Butwal, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
